@@ -1,0 +1,5 @@
+*
+!.gitignore
+!ched_scraper.py
+!README.md
+!requirements.txt
